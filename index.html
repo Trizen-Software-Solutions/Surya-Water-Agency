@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Surya Water Agency — Aqua Meridian | Nagore</title>
+  <meta name="description" content="Surya Water Agency, Periyakadai Street, Nagore. Wholesale and retail door delivery of Aqua Meridian packaged drinking water." />
+  <meta name="theme-color" content="#04070B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Tamil:wght@400;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="is-loading">
+  <!-- Full-bleed WebGL Canvas -->
+  <canvas id="webgl-canvas" aria-label="Interactive 3D Aqua Meridian Water Bottle"></canvas>
+
+  <!-- Color Wipe Transition Layer (Dialed Coffee Pattern) -->
+  <div id="color-wipe" aria-hidden="true"></div>
+
+  <!-- Subtle Analog Film Grain -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor (Desktop) -->
+  <div id="custom-cursor" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- Diegetic Preloader Gate -->
+  <div id="preloader" role="dialog" aria-label="Loading Experience">
+    <div class="preloader-inner">
+      <img src="./assets/surya-logo.png" alt="Surya Water Agency" class="preloader-logo" />
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-meta">
+        <span id="preloader-status">CALIBRATING OPTICS</span>
+        <span id="preloader-pct">00%</span>
+      </div>
+      <button id="enter-btn" class="enter-btn" type="button" disabled>
+        <span data-i18n="preloader.enter">ENTER EXPERIENCE</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Persistent Editorial HUD -->
+  <header class="site-header">
+    <a href="#chapter-01" class="brand-mark" aria-label="Surya Water Agency Home">
+      <img src="./assets/surya-logo.png" alt="சூர்யா வாட்டர் ஏஜென்சி" class="brand-logo-img" />
+    </a>
+
+    <nav class="header-actions" aria-label="Primary">
+      <button id="lang-toggle" class="hud-btn" type="button" aria-label="Switch language">தமிழ்</button>
+      <a href="#chapter-05" class="hud-btn hud-btn--accent" data-i18n="nav.order">ORDER NOW</a>
+    </nav>
+  </header>
+
+  <!-- Minimal Vertical Chapter Telemetry -->
+  <aside class="chapter-rail" aria-hidden="true">
+    <span class="rail-index" id="rail-index">01</span>
+    <div class="rail-track"><div class="rail-fill" id="rail-fill"></div></div>
+    <span class="rail-total">05</span>
+  </aside>
+
+  <!-- Scrollable Choreographed Chapters -->
+  <main id="scroll-container">
+
+    <!-- CHAPTER 01: HERO -->
+    <section id="chapter-01" class="chapter chapter--hero" data-chapter="01">
+      <div class="chapter-grid">
+        <div class="hero-top-meta">
+          <span class="mono-tag" data-i18n="hero.dragHint">DRAG TO ROTATE 360°</span>
+        </div>
+
+        <div class="hero-headline-wrap">
+          <h1 class="display-xl" data-i18n="hero.title">PURE<br/>HYDRATION</h1>
+          <p class="hero-sub" data-i18n="hero.subtitle">
+            Aqua Meridian packaged drinking water. Delivered cold and sealed across Nagore — wholesale and retail.
+          </p>
+        </div>
+
+        <div class="hero-footer">
+          <a href="tel:7448399376" class="direct-link">
+            <span class="mono-label" data-i18n="hero.callLabel">DIRECT LINE</span>
+            <span class="direct-number">74483 99376</span>
+          </a>
+          <div class="scroll-cue">
+            <span data-i18n="hero.scroll">SCROLL TO EXPLORE</span>
+            <span class="scroll-line"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 02: ANATOMY & PURITY -->
+    <section id="chapter-02" class="chapter chapter--anatomy" data-chapter="02">
+      <div class="chapter-split">
+        <div class="editorial-col">
+          <span class="mono-index">02 / PURITY ARCHITECTURE</span>
+          <h2 class="display-lg" data-i18n="anatomy.title">SEALED AT<br/>THE SOURCE</h2>
+          <p class="body-copy" data-i18n="anatomy.desc">
+            Every Aqua Meridian bottle goes through multi-stage reverse osmosis, UV sterilization, and mineral balancing before reaching your doorstep.
+          </p>
+
+          <div class="spec-list">
+            <button class="spec-row is-active" data-focus="cap" type="button">
+              <span class="spec-num">01</span>
+              <span class="spec-text">
+                <strong data-i18n="anatomy.s1Title">Tamper-Evident Emerald Seal</strong>
+                <small data-i18n="anatomy.s1Sub">Hermetic break-ring cap locked at bottling</small>
+              </span>
+            </button>
+            <button class="spec-row" data-focus="label" type="button">
+              <span class="spec-num">02</span>
+              <span class="spec-text">
+                <strong data-i18n="anatomy.s2Title">Balanced Mineral Profile</strong>
+                <small data-i18n="anatomy.s2Sub">Crisp TDS calibration for clean daily hydration</small>
+              </span>
+            </button>
+            <button class="spec-row" data-focus="grip" type="button">
+              <span class="spec-num">03</span>
+              <span class="spec-text">
+                <strong data-i18n="anatomy.s3Title">Food-Grade Virgin PET</strong>
+                <small data-i18n="anatomy.s3Sub">Ribbed structural clarity built for cold storage</small>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03: FORMATS (DIALED COFFEE SPIN + COLOR WIPE) -->
+    <section id="chapter-03" class="chapter chapter--formats" data-chapter="03">
+      <div class="formats-layout">
+        <div class="formats-header">
+          <span class="mono-index">03 / FORMATS</span>
+          <h2 class="display-lg" id="format-headline" data-i18n="formats.f1Name">1 LITRE</h2>
+          <p class="body-copy" id="format-desc" data-i18n="formats.f1Desc">
+            The everyday standard for homes, offices, and events. Available in single bottles or shrink-wrapped wholesale cases.
+          </p>
+        </div>
+
+        <div class="format-controls" role="tablist" aria-label="Bottle Sizes">
+          <button class="format-tab" data-variant="500ml" role="tab" aria-selected="false" type="button">
+            <span class="tab-vol">500 ML</span>
+            <span class="tab-use" data-i18n="formats.t0">EVENTS & TRAVEL</span>
+          </button>
+          <button class="format-tab is-active" data-variant="1l" role="tab" aria-selected="true" type="button">
+            <span class="tab-vol">1 LITRE</span>
+            <span class="tab-use" data-i18n="formats.t1">DAILY STANDARD</span>
+          </button>
+          <button class="format-tab" data-variant="2l" role="tab" aria-selected="false" type="button">
+            <span class="tab-vol">2 LITRE</span>
+            <span class="tab-use" data-i18n="formats.t2">FAMILY TABLE</span>
+          </button>
+          <button class="format-tab" data-variant="20l" role="tab" aria-selected="false" type="button">
+            <span class="tab-vol">20 LITRE</span>
+            <span class="tab-use" data-i18n="formats.t3">DISPENSER CAN</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 04: LOGISTICS & DOOR DELIVERY -->
+    <section id="chapter-04" class="chapter chapter--delivery" data-chapter="04">
+      <div class="delivery-layout">
+        <div class="delivery-copy">
+          <span class="mono-index">04 / DOOR DELIVERY</span>
+          <h2 class="display-lg" data-i18n="delivery.title">WHOLESALE.<br/>RETAIL.<br/>ON TIME.</h2>
+          <p class="body-copy" data-i18n="delivery.desc">
+            From single-home refills to wedding halls, shops, and bulk commercial supply — Surya Water Agency delivers straight from Periyakadai Street across Nagore.
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <span class="metric-val">100%</span>
+            <span class="metric-lbl" data-i18n="delivery.m1">SEALED STOCK</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-val">BULK</span>
+            <span class="metric-lbl" data-i18n="delivery.m2">WHOLESALE & EVENTS</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-val">DOOR</span>
+            <span class="metric-lbl" data-i18n="delivery.m3">DIRECT DELIVERY</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-val">NAGORE</span>
+            <span class="metric-lbl" data-i18n="delivery.m4">PERIYAKADAI STREET</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 05: DIRECT ORDER & FOOTER -->
+    <section id="chapter-05" class="chapter chapter--order" data-chapter="05">
+      <div class="order-shell">
+        <div class="order-intro">
+          <span class="mono-index">05 / DISPATCH</span>
+          <h2 class="display-lg" data-i18n="order.title">BOOK YOUR<br/>DELIVERY</h2>
+          <p class="body-copy" data-i18n="order.desc">
+            Select your pack and quantity below to send a pre-filled WhatsApp order directly to Surya Water Agency, or call us immediately.
+          </p>
+
+          <div class="agency-address">
+            <img src="./assets/surya-logo.png" alt="Surya Water Agency" class="footer-logo" />
+            <p class="address-line" data-i18n="order.address">Periyakadai Street, Nagore, Tamil Nadu</p>
+            <a href="tel:7448399376" class="address-phone">+91 74483 99376</a>
+          </div>
+        </div>
+
+        <form id="order-form" class="order-panel">
+          <div class="field-group">
+            <label for="order-size" class="mono-label" data-i18n="order.sizeLabel">SELECT FORMAT</label>
+            <select id="order-size" name="size">
+              <option value="500ml Case (24 Bottles)">500 ML — Case (24 Bottles)</option>
+              <option value="1L Case (12 Bottles)" selected>1 Litre — Case (12 Bottles)</option>
+              <option value="2L Case (9 Bottles)">2 Litre — Case (9 Bottles)</option>
+              <option value="20L Dispenser Can">20 Litre — Dispenser Can</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="order-qty" class="mono-label" data-i18n="order.qtyLabel">QUANTITY</label>
+              <div class="stepper">
+                <button type="button" id="qty-dec" aria-label="Decrease quantity">−</button>
+                <input id="order-qty" name="qty" type="number" min="1" max="500" value="5" />
+                <button type="button" id="qty-inc" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="order-type" class="mono-label" data-i18n="order.typeLabel">ORDER TYPE</label>
+              <select id="order-type" name="type">
+                <option value="Retail">Retail / Home</option>
+                <option value="Wholesale">Wholesale / Shop</option>
+                <option value="Event / Function">Event / Function</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="order-area" class="mono-label" data-i18n="order.areaLabel">DELIVERY LANDMARK (NAGORE)</label>
+            <input id="order-area" name="area" type="text" placeholder="e.g. Periyakadai Street, Nagore" />
+          </div>
+
+          <div class="order-cta-row">
+            <button type="submit" class="btn-primary" data-i18n="order.whatsappBtn">ORDER ON WHATSAPP</button>
+            <a href="tel:7448399376" class="btn-secondary" data-i18n="order.callBtn">CALL 74483 99376</a>
+          </div>
+        </form>
+      </div>
+
+      <footer class="site-footer">
+        <span>© <span id="year"></span> SURYA WATER AGENCY — NAGORE</span>
+        <span>AQUA MERIDIAN PACKAGED DRINKING WATER</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

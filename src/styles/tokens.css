@@ -1,0 +1,26 @@
+:root {
+  --bg-obsidian: #04070B;
+  --bg-slate: #0A1118;
+  --ink-bone: #F2F1EC;
+  --ink-muted: rgba(242, 241, 236, 0.62);
+  --hairline: rgba(242, 241, 236, 0.14);
+  --hairline-strong: rgba(242, 241, 236, 0.34);
+
+  --accent-emerald: #0E8A64;
+  --accent-surya: #E89B2D;
+  --accent-crimson: #D92626;
+
+  --font-display: 'Syne', 'Noto Sans Tamil', sans-serif;
+  --font-body: 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[lang="ta"] .display-xl,
+html[lang="ta"] .display-lg {
+  font-family: 'Noto Sans Tamil', 'Syne', sans-serif;
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+}
